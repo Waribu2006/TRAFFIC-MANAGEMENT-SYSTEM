@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Traffic Reporter</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+
+<h2>🚦 Traffic Reporter</h2>
+
+<div id="map"></div>
+
+<form id="reportForm">
+  <input type="text" id="description" placeholder="What's happening?" required />
+  
+  <select id="type">
+    <option value="traffic">Traffic</option>
+    <option value="accident">Accident</option>
+    <option value="roadblock">Roadblock</option>
+  </select>
+
+  <button type="submit">Report</button>
+</form>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
